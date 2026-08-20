@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard - DSMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">D</span> DSMS
+    </a>
+    <div class="nav-links" id="navLinks"></div>
+  </nav>
+
+  <main class="container">
+    <div class="flex-between">
+      <div>
+        <h1 class="page-title">Admin Dashboard</h1>
+        <p class="subtitle" id="welcomeText">All applications</p>
+      </div>
+      <a href="reports.html" class="btn btn-outline">View Reports</a>
+    </div>
+
+    <div id="alertBox" class="alert"></div>
+
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Student</th>
+            <th>Scholarship</th>
+            <th>CGPA</th>
+            <th>Income</th>
+            <th>Eligibility</th>
+            <th>Amount</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="applicationsBody"></tbody>
+      </table>
+    </div>
+    <div class="empty-state" id="applicationsEmpty" hidden>No applications have been submitted yet.</div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/admin-dashboard.js"></script>
+</body>
+</html>

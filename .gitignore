@@ -1,0 +1,62 @@
+# Target & Build artifacts
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Uploaded & runtime files
+uploads/
+**/uploads/
+backend/uploads/
+
+# Dependency directories & Node.js
+node_modules/
+**/node_modules/
+jspm_packages/
+.npm
+.yarn/
+
+# Environment files & Secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+
+# IDE & Editor config
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.nb-gradle/
+.nbbuild/
+build/
+.qodo/
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs & Temporary files
+*.log
+logs/
+*.tmp
+*.swp
+*.bak

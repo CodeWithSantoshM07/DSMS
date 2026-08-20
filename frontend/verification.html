@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verification - DSMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">D</span> DSMS
+    </a>
+    <div class="nav-links" id="navLinks"></div>
+  </nav>
+
+  <main class="container-narrow">
+    <a href="admin-dashboard.html" class="muted">&larr; Back to dashboard</a>
+
+    <div class="card" style="margin-top:14px;">
+      <div class="flex-between mb-2">
+        <h1 class="page-title mt-0">Verification View</h1>
+        <span id="appStatusBadge"></span>
+      </div>
+
+      <div id="alertBox" class="alert"></div>
+
+      <!-- Application details -->
+      <div class="profile-grid" id="appDetails"></div>
+
+      <hr class="divider" />
+
+      <!-- Uploaded documents -->
+      <h3>Uploaded Documents</h3>
+      <ul class="docs-list" id="documentsList">
+        <li class="muted">No documents were uploaded with this application.</li>
+      </ul>
+
+      <hr class="divider" />
+
+      <!-- Verification decision form (admin only) -->
+      <form id="verifyForm" novalidate>
+        <div class="form-group">
+          <label for="decision">Decision</label>
+          <select class="select" id="decision" required>
+            <option value="">Select...</option>
+            <option value="VERIFIED">Verified - documents are valid</option>
+            <option value="REJECTED">Rejected - documents are invalid</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="remark">Remark (optional)</label>
+          <textarea class="input" id="remark" placeholder="Add a note about this verification"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" id="submitBtn">Submit Decision</button>
+      </form>
+
+      <p class="muted text-center mt-2">Only admins can change verification status.</p>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/verification.js"></script>
+</body>
+</html>

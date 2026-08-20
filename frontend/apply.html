@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply - DSMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">D</span> DSMS
+    </a>
+    <div class="nav-links" id="navLinks"></div>
+  </nav>
+
+  <main class="container-narrow">
+    <div class="card">
+      <h1 class="page-title">Scholarship Application</h1>
+      <p class="subtitle" id="applySubtitle">Submitting your application...</p>
+
+      <div id="alertBox" class="alert"></div>
+
+      <div class="card" id="eligibilityCard" style="padding:16px;"></div>
+
+      <form id="applyForm" novalidate>
+        <div class="form-group">
+          <label for="studentName">Student Name *</label>
+          <input class="input" type="text" id="studentName" name="studentName" required placeholder="Enter or confirm your full name" />
+          <div class="hint">Please confirm your full name for this application.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="scholarshipSelect">Scholarship</label>
+          <select class="select" id="scholarshipSelect" required></select>
+        </div>
+
+        <div class="form-group">
+          <label for="incomeDoc">Income Certificate *</label>
+          <input class="input" type="file" id="incomeDoc" name="files" accept=".pdf,.png,.jpg,.jpeg" />
+          <div class="hint">PDF / image of your income certificate.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="markDoc">Mark Sheet (CGPA proof) *</label>
+          <input class="input" type="file" id="markDoc" name="files" accept=".pdf,.png,.jpg,.jpeg" />
+          <div class="hint">PDF / image of your latest mark sheet.</div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="submitBtn">Submit Application</button>
+      </form>
+
+      <p class="muted text-center mt-2"><a href="student-dashboard.html">&larr; Back to dashboard</a></p>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/apply.js"></script>
+</body>
+</html>

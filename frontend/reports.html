@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reports - DSMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">D</span> DSMS
+    </a>
+    <div class="nav-links" id="navLinks"></div>
+  </nav>
+
+  <main class="container">
+    <div class="flex-between">
+      <div>
+        <h1 class="page-title">Scholarship Reports</h1>
+        <p class="subtitle">Summary of applications and total amount allocated.</p>
+      </div>
+      <a href="admin-dashboard.html" class="btn btn-outline">Back to Dashboard</a>
+    </div>
+
+    <div id="alertBox" class="alert"></div>
+
+    <!-- Summary numbers -->
+    <div class="stats" id="statsRow"></div>
+
+    <!-- Charts -->
+    <div class="row">
+      <div class="col">
+        <div class="card">
+          <h3 class="mt-0">Application Status Distribution</h3>
+          <canvas id="statusChart" height="120"></canvas>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <h3 class="mt-0">Allocation Overview</h3>
+          <canvas id="amountChart" height="120"></canvas>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">DSMS &middot; Reports</footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/reports.js"></script>
+</body>
+</html>
